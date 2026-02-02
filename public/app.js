@@ -4,6 +4,10 @@
  * - Form with First Name, Last Name, Email (all required)
  * - Shows list of users after form submission
  * - Provides button to add more users
+ * 
+ * @version 1.0.0
+ * @author Ben Dotte
+ * @see https://acquia.atlassian.net/browse/CCSRE-4533
  */
 
 class UserRegistrationApp {
