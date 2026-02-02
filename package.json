@@ -1,0 +1,18 @@
+{
+  "name": "user-registration-app",
+  "version": "1.0.0",
+  "description": "Simple web app for user registration with form validation - CCSRE-4533",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest --coverage",
+    "test:watch": "jest --watch"
+  },
+  "keywords": ["user", "registration", "form"],
+  "author": "Ben Dotte",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0"
+  }
+}
